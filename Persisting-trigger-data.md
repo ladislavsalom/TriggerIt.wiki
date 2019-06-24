@@ -1,3 +1,6 @@
+## LiteDB Persistor example
+
+```
 public class LiteDbEventsPersistor : TriggerIt.Persisting.IPersitor
 {
 	private const string EventsCollectionName = "TriggerItEvents";
@@ -57,3 +60,4 @@ public class LiteDbEventsPersistor : TriggerIt.Persisting.IPersitor
 		}
 	}
 }
+```
